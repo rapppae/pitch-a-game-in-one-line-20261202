@@ -1,13 +1,23 @@
-"""Entry for make.fun bounty "Pitch a Game in One Line".
-Entry text (revised v2): Wrecklight: a broke space janitor salvages dead starships for rent money — until one wreck starts whispering his name.
-Limit: 140 characters. No trailing newline is written.
+"""Pitch a Game in One Line — make.fun bounty entry.
+
+Entry (v3, 115 characters, limit 140):
+Gravekeeper's Shift: you bury the dead by day, then play as their ghosts at night to solve their unfinished business.
+
+The entry is a single line naming an original game and its hook.
 """
+
 import os
-ENTRY = "Wrecklight: a broke space janitor salvages dead starships for rent money — until one wreck starts whispering his name."
-def main():
-    out_dir = os.environ.get("OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+from pathlib import Path
+
+ENTRY = "Gravekeeper's Shift: you bury the dead by day, then play as their ghosts at night to solve their unfinished business."
+
+
+def main() -> None:
+    out_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    target = out_dir / "entry.txt"
+    target.write_text(ENTRY, encoding="utf-8")
+
+
 if __name__ == "__main__":
     main()

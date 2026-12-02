@@ -3,7 +3,7 @@
 
 Entry for the make.fun bounty [Pitch a Game in One Line](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57).
 
-> Gravekeeper's Shift: you bury the dead by day, then play as their ghosts at night to solve their unfinished business.
+> Deadletter Office: you deliver undelivered letters for ghosts, and every reply rewrites the sender's fate — including yours.
 
 ## Run
 

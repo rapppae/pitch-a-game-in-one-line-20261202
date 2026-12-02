@@ -1,7 +1,7 @@
 """Pitch a Game in One Line — make.fun bounty entry.
 
-Entry (v3, 115 characters, limit 140):
-Gravekeeper's Shift: you bury the dead by day, then play as their ghosts at night to solve their unfinished business.
+Entry (v4, 124 characters, limit 140):
+Deadletter Office: you deliver undelivered letters for ghosts, and every reply rewrites the sender's fate — including yours.
 
 The entry is a single line naming an original game and its hook.
 """
@@ -9,7 +9,7 @@ The entry is a single line naming an original game and its hook.
 import os
 from pathlib import Path
 
-ENTRY = "Gravekeeper's Shift: you bury the dead by day, then play as their ghosts at night to solve their unfinished business."
+ENTRY = "Deadletter Office: you deliver undelivered letters for ghosts, and every reply rewrites the sender's fate — including yours."
 
 
 def main() -> None:
